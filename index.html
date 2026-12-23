@@ -97,55 +97,55 @@
     <div class="projects-grid">
 
       <div class="project-card cat-code" onclick="openOverlay(
-        'Ferme Maher – Oasis',
-        'Janvier 2026 – En cours',
-        '<strong>📍 Contexte</strong><br>Mission freelance pour ma tante, gérante d\'une ferme saisonnière au Maroc proposant la location d\'espaces verts avec piscine et restauration (petits-déjeuners et déjeuners). Projet individuel lancé en janvier 2026, en cours de développement.<br><br><strong>🎯 Objectifs</strong><br>Digitaliser la gestion des réservations pour remplacer un suivi manuel, offrir aux clients une interface de réservation autonome, et donner à l\'administratrice une vue centralisée sur les disponibilités et les commandes.<br><br><strong>⚙️ Actions réalisées</strong><br>Conception du schéma de base de données (tables users et reservations). Développement Full-stack avec Next.js 15, Prisma et PostgreSQL. Mise en place d\'un système d\'authentification avec rôles distincts (client / admin) via Auth.js v5. Intégration de Tailwind CSS pour l\'interface.<br><br><strong>📊 Résultats</strong><br>Application à mi-parcours : authentification fonctionnelle, modèle de données opérationnel, interface en cours d\'intégration. Livraison prévue avant la saison estivale.',
-        ['Next.js 15', 'TypeScript', 'Tailwind CSS', 'Auth.js v5', 'Prisma', 'PostgreSQL'],
-        'img/fermemaher.png'
+        'Stats Volley',
+        'Décembre 2026',
+        '<strong>📍 Contexte</strong><br>Projet personnel né d\'un besoin réel : suivre les statistiques de mon équipe de volley depuis un iPad.<br><br><strong>🎯 Objectifs</strong><br>Saisir vite les actions et les fautes en plein match, résumer la rencontre et orienter les entraînements.<br><br><strong>⚙️ Actions réalisées</strong><br>Saisie sur un terrain visuel, gestion du libéro, des changements et des temps morts, sauvegarde locale et mode hors ligne installable. Interface avec thème sombre et plusieurs palettes.<br><br><strong>📊 Résultats</strong><br>Une application installable qui fonctionne sans connexion et conserve les données sur l’appareil.',
+        ['HTML', 'CSS', 'JavaScript', 'PWA'],
+        'img/statsvolley.png'
       )">
-        <div class="project-img"><img src="img/fermemaher.png" alt=""></div>
+        <div class="project-img"><img src="img/statsvolley.png" alt="Stats Volley"></div>
         <div class="project-info">
           <div class="project-meta">
-            <span class="project-name">Ferme Maher</span>
-            <span class="project-date">En cours</span>
+            <span class="project-name">Stats Volley</span>
+            <span class="project-date">Décembre 2026</span>
           </div>
-          <p class="project-desc">Plateforme de réservation de loisirs. Digitalisation complète de l'expérience client.</p>
+          <p class="project-desc">Application sur iPad pour suivre les statistiques de mon équipe de volley en plein match.</p>
+          <button class="btn-savoir">En savoir plus ›</button>
+        </div>
+      </div>
+
+      <div class="project-card cat-code cat-ia" onclick="openOverlay(
+        'Carnet de Teyvat',
+        'Nov. à déc. 2026',
+        '<em>Guide de fan Genshin Impact avec assistant IA local</em><br><br>Carnet de Teyvat est un site de fan sur Genshin Impact, créé pour un projet d\'école dont l\'objectif était d\'intégrer un LLM dans un site web. Il réunit tous les personnages avec leurs builds, les armes, les artefacts et les ressources à farmer, dans un style sombre inspiré de l\'interface du jeu et de HoYoLAB. Un assistant, représenté par une mascotte animée, répond aux questions grâce à un modèle de langage qui tourne entièrement en local.<br><br><strong>⚙️ Technique</strong><br>Le site est écrit en HTML, CSS et JavaScript pur, sans framework, avec des modules ES et une architecture claire : design tokens CSS, composants, une section par fichier, données séparées du code. Les données (122 personnages, 256 armes, 63 sets d\'artefacts, 24 livres de talent) sont générées par un script Node.js à partir de la base genshin-db, avec les noms officiels en français. Les listes s\'affichent par paliers de lignes complètes avec un bouton « Afficher plus », et les textes longs sont tronqués avec un bouton « Voir plus ». Les images disposent d\'une chaîne de sources de secours pour rester fiables.<br><br><strong>🤖 Assistant</strong><br>L\'assistant utilise Ollama et le modèle qwen2.5:3b en streaming. Comme un petit modèle se trompe facilement (il avait inventé des réactions élémentaires), j\'ai appliqué le principe « le code calcule, le LLM explique » : un routeur de questions envoie les équipes, les réactions, les builds et le farm à du code déterministe et testé.<br><br><a href=&quot;https://github.com/saeediyasmine/cours-ia-3iw-tp/tree/main/app/genshin-site&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;>Voir le code sur GitHub</a>',
+        ['HTML5', 'CSS3', 'JavaScript (modules ES)', 'Node.js', 'Ollama', 'LLM local (qwen2.5:3b)', 'genshin-db', 'esbuild', 'SVG', 'node:test'],
+        'img/teyvat.jpg'
+      )">
+        <div class="project-img"><img src="img/teyvat.jpg" alt="Accueil de Carnet de Teyvat avec les pastilles d'éléments" loading="lazy"></div>
+        <div class="project-info">
+          <div class="project-meta">
+            <span class="project-name">Carnet de Teyvat</span>
+            <span class="project-date">2026</span>
+          </div>
+          <p class="project-desc">Guide de fan Genshin Impact : 122 personnages, 256 armes, 63 sets d'artefacts et un assistant IA qui tourne en local avec Ollama. Projet d'école en HTML, CSS et JavaScript.</p>
           <button class="btn-savoir">En savoir plus ›</button>
         </div>
       </div>
 
       <div class="project-card cat-code" onclick="openOverlay(
-        'On Sort ?',
-        'Mars 2026',
-        '<strong>📍 Contexte</strong><br>Projet d\'école réalisé en équipe de 4 personnes (2 créatifs, 2 développeuses) sur 4 jours. Contrainte technique : utiliser CakePHP sans recourir au scaffolding automatique.<br><br><strong>🎯 Objectifs</strong><br>Créer une application dédiée à l\'organisation de sorties en groupe, permettant de simplifier la prise de décision collective et de rendre la planification d\'activités plus fluide et équitable entre amis.<br><br><strong>⚙️ Actions réalisées</strong><br>Développement des fonctionnalités principales : wishlists partagées, système de votes pour choisir les activités, saisie des disponibilités et du budget par membre, chat de groupe et calendrier des activités planifiées. Architecture MVC avec CakePHP et base de données MySQL.<br><br><strong>📊 Résultats</strong><br>Application fonctionnelle livrée dans les délais impartis. Projet actuellement en pause, avec l\'ambition d\'une reprise et d\'un déploiement réel à terme.',
-        ['CakePHP', 'MySQL', 'HTML', 'CSS'],
-        'img/onsort2.avif'
+        'Serveur web Linux',
+        'Décembre 2026',
+        '<strong>📍 Contexte</strong><br>Projet d\'école en binôme : héberger un site statique sur un serveur Debian chez AWS EC2.<br><br><strong>🎯 Objectifs</strong><br>Administrer un serveur, gérer les utilisateurs et les droits, sécuriser l\'accès et automatiser les tâches.<br><br><strong>⚙️ Actions réalisées</strong><br>Configuration de Nginx, des groupes, permissions et ACL, de l\'accès SSH par clé et de Fail2ban. Scripts Bash de déploiement et de monitoring, lancé par un timer systemd. Rédaction d\'un runbook.<br><br><strong>📊 Résultats</strong><br>Serveur configuré et documenté, avec un contrôle automatique toutes les 5 minutes.',
+        ['Debian', 'Nginx', 'Bash', 'AWS EC2', 'Fail2ban'],
+        'img/linux.svg'
       )">
-        <div class="project-img"><img src="img/onsort.png" alt=""></div>
+        <div class="project-img"><img src="img/linux.svg" alt="Serveur web Linux"></div>
         <div class="project-info">
           <div class="project-meta">
-            <span class="project-name">On sort ?</span>
-            <span class="project-date">Mars 2026</span>
+            <span class="project-name">Serveur web Linux</span>
+            <span class="project-date">Décembre 2026</span>
           </div>
-          <p class="project-desc">Projet d'école : application de planification de sorties en groupe avec votes, wishlists et calendrier.</p>
-          <button class="btn-savoir">En savoir plus ›</button>
-        </div>
-      </div>
-
-      <div class="project-card cat-code" onclick="openOverlay(
-        'The Glazed',
-        'Février 2026',
-        '<strong>📍 Contexte</strong><br>Projet d\'école individuel réalisé en 4 jours. Contrainte : concevoir un jeu vidéo dont le thème devait être lié à la température. Développement en Vanilla JS, HTML et CSS, sans framework ni moteur externe.<br><br><strong>🎯 Objectifs</strong><br>Développer un jeu de survie narratif jouable dans le navigateur, où chaque décision du joueur a des conséquences concrètes sur l\'évolution de l\'histoire et la survie du personnage, en alliant programmation et direction créative.<br><br><strong>⚙️ Actions réalisées</strong><br>Conception intégrale de l\'univers et du scénario (lore, personnages, embranchements narratifs). Développement d\'un système de variables pour gérer les choix du joueur, son état de survie et l\'évolution de l\'histoire. Intégration d\'une interface immersive en HTML/CSS pur.<br><br><strong>📊 Résultats</strong><br>Jeu narratif complet et jouable livré en 4 jours, valorisant une double compétence : développement front-end et direction artistique / scénaristique.',
-        ['HTML', 'CSS', 'Vanilla JS'],
-        'img/theglazed.png'
-      )">
-        <div class="project-img"><img src="img/tg.jpg" alt=""></div>
-        <div class="project-info">
-          <div class="project-meta">
-            <span class="project-name">The Glazed</span>
-            <span class="project-date">Février 2026</span>
-          </div>
-          <p class="project-desc">Projet d'école : jeu vidéo de survie narratif en Vanilla JS, conçu en 4 jours.</p>
+          <p class="project-desc">Projet d'école : mise en place et sécurisation d'un serveur Debian avec Nginx.</p>
           <button class="btn-savoir">En savoir plus ›</button>
         </div>
       </div>
