@@ -81,31 +81,7 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   });
 
-  // TELECHARGEMENT CV
-  const cvBtn = document.getElementById('downloadCV');
-  if (cvBtn) {
-    cvBtn.addEventListener('click', function (e) {
-      e.preventDefault();
-      const fileUrl = this.getAttribute('href');
-      const fileName = 'Yasmine_Saeed_Ismail_CV.pdf';
-      fetch(fileUrl)
-        .then(response => response.blob())
-        .then(blob => {
-          const url = window.URL.createObjectURL(blob);
-          const a = document.createElement('a');
-          a.style.display = 'none';
-          a.href = url;
-          a.download = fileName;
-          document.body.appendChild(a);
-          a.click();
-          window.URL.revokeObjectURL(url);
-          document.body.removeChild(a);
-        })
-        .catch(() => alert('Erreur lors du téléchargement du fichier.'));
-    });
-  }
-
-  // BURGER MENU
+// BURGER MENU
   const burgerBtn = document.getElementById('burgerBtn');
   const mobileMenu = document.getElementById('mobileMenu');
   const mobileMenuClose = document.getElementById('mobileMenuClose');
