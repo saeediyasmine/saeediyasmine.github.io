@@ -1,10 +1,4 @@
-/* =========================================================
-   RESPONSIVE.CSS — Mobile uniquement (max-width: 768px)
-   À linker APRÈS style.css et projects.css dans le <head>
-   Ne modifie AUCUN style desktop.
-   ========================================================= */
 
-/* ── MENU BURGER ── */
 .burger-btn {
   display: none;
   flex-direction: column;
@@ -26,7 +20,6 @@
   transition: all 0.3s ease;
 }
 
-/* État ouvert du burger */
 .burger-btn.open span:nth-child(1) {
   transform: translateY(8px) rotate(45deg);
 }
@@ -38,7 +31,6 @@
   transform: translateY(-8px) rotate(-45deg);
 }
 
-/* ── MENU MOBILE (panneau déroulant) ── */
 .mobile-menu {
   display: none;
   position: fixed;
@@ -90,10 +82,8 @@
   line-height: 1;
 }
 
-/* ── BREAKPOINT PRINCIPAL : 768px ── */
 @media (max-width: 768px) {
 
-  /* NAV */
   .nav-links {
     display: none !important;
   }
@@ -106,7 +96,6 @@
     padding: 0 20px;
   }
 
-  /* HERO */
   .hero-section {
     padding: 40px 20px 60px;
   }
@@ -139,7 +128,6 @@
     width: 260px;
   }
 
-  /* BANNER */
   .banner-contenair {
     margin: 0 16px;
     flex-direction: column;
@@ -163,7 +151,6 @@
     height: 42px;
   }
 
-  /* ABOUT */
   .about-me-section {
     padding: 50px 20px;
   }
@@ -176,7 +163,6 @@
     font-size: 15px;
   }
 
-  /* SERVICES */
   .services-section {
     padding: 40px 20px;
   }
@@ -186,7 +172,6 @@
     gap: 20px;
   }
 
-  /* SKILLS */
   .skills-section {
     padding: 40px 20px;
   }
@@ -220,7 +205,6 @@
     gap: 16px;
   }
 
-  /* PROJECTS */
   .projects-wrapper {
     padding: 0 16px;
   }
@@ -256,7 +240,6 @@
     margin: 24px 0;
   }
 
-  /* EXPERIENCE / TIMELINE */
   .experience-section {
     padding: 50px 20px;
   }
@@ -299,7 +282,6 @@
     margin: 0;
   }
 
-  /* FOOTER / CONTACT */
   #contact {
     grid-template-columns: 1fr;
     gap: 40px;
@@ -319,7 +301,6 @@
     justify-content: center;
   }
 
-  /* OVERLAY */
   .overlay-box {
     border-radius: 20px;
   }
@@ -337,7 +318,6 @@
   }
 }
 
-/* ── BREAKPOINT TABLETTE : 480px–768px ── */
 @media (min-width: 481px) and (max-width: 768px) {
   .hero-title {
     font-size: 42px;
@@ -352,7 +332,6 @@
   }
 }
 
-/* ── TRÈS PETIT ÉCRAN : < 400px ── */
 @media (max-width: 400px) {
   .hero-title {
     font-size: 30px;

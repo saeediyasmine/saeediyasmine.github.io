@@ -14,7 +14,6 @@
 html { scroll-behavior: smooth; }
 body { font-family: var(--font); color: var(--dark); background: #fff; }
 
-/* ── NAV ── */
 .navbar {
   height: 100px;
   background-color: #ffffff;
@@ -23,7 +22,7 @@ body { font-family: var(--font); color: var(--dark); background: #fff; }
   padding: 22px 24px;
   justify-content: space-between;
   align-items: center;
-  position: sticky; /* Reste en haut au scroll */
+  position: sticky; 
   top: 0;
   z-index: 1000;
   font-family: var(--font);
@@ -35,28 +34,28 @@ body { font-family: var(--font); color: var(--dark); background: #fff; }
   margin: 0 auto;
   padding: 0 48px;
   display: flex;
-  justify-content: space-between; /* Logo à gauche, liens à droite */
+  justify-content: space-between; 
   align-items: center;
 }
 
 .nav-links li.dropdown {
-  position: relative; /* Important pour positionner le sous-menu juste en dessous */
+  position: relative; 
 }
 .nav-links li.dropdown:hover .dropdown-menu {
-  display: block; /* Affiche le sous-menu au survol */
+  display: block; 
 }
 
 .dropdown-menu {
   position: absolute;
-  top: 100%; /* Se place juste en dessous du texte "Projects" */
+  top: 100%; 
   left: 50%;
-  transform: translateX(-50%); /* Centre le sous-menu par rapport au mot */
+  transform: translateX(-50%); 
   background-color: #ffffff;
   list-style: none;
   padding: 10px 20px;
   border-radius: 10px;
   box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
-  display: none; /* CACHÉ */
+  display: none; 
   min-width: 120px;
   text-align: center;
   z-index: 1000;
@@ -65,22 +64,20 @@ body { font-family: var(--font); color: var(--dark); background: #fff; }
 .dropdown-menu a {
   font-size: 14px !important;
   color: var(--dark) !important;
-  white-space: nowrap; /* Empêche le texte de revenir à la ligne */
-  text-shadow: none !important; /* On peut enlever l'ombre pour le sous-menu */
+  white-space: nowrap; 
+  text-shadow: none !important; 
 }
 
 .dropdown-menu a:hover {
   color: var(--pink) !important;
 }
 
-/* Petit ajustement pour la navbar (enlève le width fixe qui risque de casser le design) */
 .navbar {
-  width: 100%; /* Utilise 100% au lieu de 1500px pour la réactivité */
+  width: 100%; 
   max-width: 100vw;
   box-sizing: border-box;
 }
 
-/* Style du Logo */
 .nav-logo {
   color: #300D19;
   font-family: Mogra;
@@ -100,11 +97,10 @@ body { font-family: var(--font); color: var(--dark); background: #fff; }
   color : inherit;
 }
 
-/* Liste des liens */
 .nav-links {
   display: flex;
   list-style: none;
-  gap: 40px; /* Espace entre les mots */
+  gap: 40px; 
   margin: 0;
   padding: 0;
   text-shadow: 0 4px 4px rgba(0, 0, 0, 0.15);
@@ -112,30 +108,26 @@ body { font-family: var(--font); color: var(--dark); background: #fff; }
 
 .nav-links a {
   text-decoration: none;
-  color: var(--dark); /* Utilise ton #1a1a1a */
+  color: var(--dark); 
   font-size: 18px;
   font-weight: 500;
   transition: color 0.3s ease;
 }
 
-/* Effet au survol ou page active */
 .nav-links a:hover, 
 .nav-links a.active {
-  color: var(--pink); /* Utilise ton rose #e91e7a */
+  color: var(--pink); 
 }
 
-/* Responsive mobile */
 @media (max-width: 768px) {
   .nav-links {
-    display: none; /* Cache les liens sur mobile pour faire un menu burger plus tard */
+    display: none; 
   }
   .nav-container {
     padding: 0 20px;
   }
 }
 
-
-/* ── SECTION COMMON ── */
 section { padding: 60px 48px; max-width: 900px; margin: 0 auto; }
 .section-title {
   font-size: 48px;
@@ -143,8 +135,6 @@ section { padding: 60px 48px; max-width: 900px; margin: 0 auto; }
   margin-bottom: 32px;
 }
 
-/* ── PROJECTS ── */
-/* Utilisation de tes variables :root */
 .projects-wrapper {
   max-width: 1400px;
   width: 100%;
@@ -165,7 +155,6 @@ section { padding: 60px 48px; max-width: 900px; margin: 0 auto; }
   margin-bottom: 40px;
 }
 
-/* GRILLE FORCÉE SUR 3 COLONNES */
 .projects-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -174,7 +163,6 @@ section { padding: 60px 48px; max-width: 900px; margin: 0 auto; }
   width: 100%;
 }
 
-/* La Carte */
 .project-card {
   border: 2px solid var(--pink);
   background-color: #ffffff;
@@ -196,7 +184,6 @@ section { padding: 60px 48px; max-width: 900px; margin: 0 auto; }
   transform: translateY(-8px);
 }
 
-
 .project-img {
   position: absolute;
   inset: 0;
@@ -205,7 +192,6 @@ section { padding: 60px 48px; max-width: 900px; margin: 0 auto; }
   z-index: 0;
 }
 
-/* Le bloc d'info rose */
 .project-info {
   background-color: var(--pink);
   border-radius: 30px;
@@ -246,33 +232,28 @@ section { padding: 60px 48px; max-width: 900px; margin: 0 auto; }
   margin-bottom: 12px;
 }
 
-/* --- Style de base commun --- */
 .badge {
   display: inline-flex;
   align-items: center;
-  padding: 6px 16px; /* Plus de padding pour la forme pilule */
-  border-radius: 50px; /* Secret de la forme capsule */
+  padding: 6px 16px; 
+  border-radius: 50px; 
   font-size: 11px;
-  font-weight: 700; /* Gras pour l'impact, comme le bouton */
+  font-weight: 700; 
   text-transform: uppercase;
-  color: #ffffff; /* Texte blanc sur dégradé */
-  border: none; /* Pas de bordure pour ce style */
+  color: #ffffff; 
+  border: none; 
   
-  /* Ajout de l'ombre portée pour le relief */
   box-shadow: 0 4px 6px rgba(0, 0, 0, 0.15); 
   filter: saturate(0.8);
   backdrop-filter: blur(4px);
   
-  transition: all 0.3s ease; /* Pour les effets au survol */
+  transition: all 0.3s ease; 
 }
 
-
-/* Effet optionnel : augmente légèrement l'ombre au survol de la carte */
 .project-card:hover .badge {
   box-shadow: 0 6px 10px rgba(0, 0, 0, 0.25);
   transform: translateY(-1px);
 }
-/* Bouton Noir */
 .btn-savoir {
   background-color: var(--dark);
   color: #ffffff;
@@ -285,7 +266,6 @@ section { padding: 60px 48px; max-width: 900px; margin: 0 auto; }
   width: 100%;
 }
 
-
 .project-filters {
   display: flex;
   justify-content: left;
@@ -293,21 +273,18 @@ section { padding: 60px 48px; max-width: 900px; margin: 0 auto; }
   margin-bottom: 40px;
 }
 
-/* Style de base (Neutre) */
-/* --- Style de base des boutons de filtre --- */
 .filter-btn {
   padding: 10px 25px;
   border-radius: 50px;
-  background: transparent; /* Fond vide par défaut */
+  background: transparent; 
   font-weight: 700;
   cursor: pointer;
   transition: all 0.3s ease;
   text-transform: uppercase;
   font-size: 12px;
-  border: 2px solid; /* On définit l'épaisseur, la couleur vient après */
+  border: 2px solid; 
 }
 
-/* --- Une seule règle de couleur pour tous les filtres --- */
 .filter-btn {
   color: var(--dark);
   border-color: var(--pink);
@@ -325,9 +302,8 @@ section { padding: 60px 48px; max-width: 900px; margin: 0 auto; }
     display: none !important;
 }
 
-/* Optionnel : pour que l'affichage soit fluide */
 .project-card.show {
-    display: flex; /* ou block selon ton design */
+    display: flex; 
     animation: fadeIn 0.4s ease forwards;
 }
 
@@ -356,7 +332,6 @@ section { padding: 60px 48px; max-width: 900px; margin: 0 auto; }
     font-weight: 600;
 }
 
-/* ── FOOTER / CONTACT ── */
 #contact {
   background: var(--dark);
   color: #fff;
@@ -423,7 +398,6 @@ section { padding: 60px 48px; max-width: 900px; margin: 0 auto; }
 }
 .btn-envoyer:hover { opacity: .85; }
 
-/* ── OVERLAY ── */
 .overlay-backdrop {
   display: none;
   position: fixed;
@@ -607,7 +581,6 @@ section { padding: 60px 48px; max-width: 900px; margin: 0 auto; }
   color: #fff;
 }
  
-/* LinkedIn garde sa couleur signature au hover */
 .social-btn--linkedin:hover {
   background: #0A66C2;
   border-color: #0A66C2;

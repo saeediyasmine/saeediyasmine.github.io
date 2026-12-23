@@ -1,4 +1,3 @@
-// OVERLAY
 function openOverlay(title, date, desc, badges, imgSrc) {
   const overlay = document.getElementById('overlay');
 
@@ -38,7 +37,6 @@ function closeOverlay(event, forceClose = false) {
 
 document.addEventListener('DOMContentLoaded', () => {
 
-  // FILTRE SKILLS
   const skillButtons = document.querySelectorAll('.filter-btn');
   const rows = document.querySelectorAll('.skills-row');
 
@@ -59,7 +57,6 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   });
 
-  // FILTRE PROJETS
   const filterButtons = document.querySelectorAll('.filter-btn');
   const projectCards = document.querySelectorAll('.project-card');
 
@@ -81,7 +78,6 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   });
 
-// BURGER MENU
   const burgerBtn = document.getElementById('burgerBtn');
   const mobileMenu = document.getElementById('mobileMenu');
   const mobileMenuClose = document.getElementById('mobileMenuClose');
@@ -104,7 +100,6 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
 });
-// Ferme la modale avec la touche Échap
 document.addEventListener('keydown', (event) => {
   if (event.key === 'Escape') closeOverlay(null, true);
 });

@@ -14,7 +14,6 @@
 html { scroll-behavior: smooth; }
 body { font-family: var(--font); color: var(--dark); background: #fff; }
 
-/* ── NAV ── */
 .navbar {
   height: 100px;
   background-color: #ffffff;
@@ -23,7 +22,7 @@ body { font-family: var(--font); color: var(--dark); background: #fff; }
   padding: 22px 24px;
   justify-content: space-between;
   align-items: center;
-  position: sticky; /* Reste en haut au scroll */
+  position: sticky; 
   top: 0;
   z-index: 1000;
   font-family: var(--font);
@@ -35,28 +34,28 @@ body { font-family: var(--font); color: var(--dark); background: #fff; }
   margin: 0 auto;
   padding: 0 48px;
   display: flex;
-  justify-content: space-between; /* Logo à gauche, liens à droite */
+  justify-content: space-between; 
   align-items: center;
 }
 
 .nav-links li.dropdown {
-  position: relative; /* Important pour positionner le sous-menu juste en dessous */
+  position: relative; 
 }
 .nav-links li.dropdown:hover .dropdown-menu {
-  display: block; /* Affiche le sous-menu au survol */
+  display: block; 
 }
 
 .dropdown-menu {
   position: absolute;
-  top: 100%; /* Se place juste en dessous du texte "Projects" */
+  top: 100%; 
   left: 50%;
-  transform: translateX(-50%); /* Centre le sous-menu par rapport au mot */
+  transform: translateX(-50%); 
   background-color: #ffffff;
   list-style: none;
   padding: 10px 20px;
   border-radius: 10px;
   box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
-  display: none; /* CACHÉ */
+  display: none; 
   min-width: 120px;
   text-align: center;
   z-index: 1000;
@@ -65,22 +64,20 @@ body { font-family: var(--font); color: var(--dark); background: #fff; }
 .dropdown-menu a {
   font-size: 14px !important;
   color: var(--dark) !important;
-  white-space: nowrap; /* Empêche le texte de revenir à la ligne */
-  text-shadow: none !important; /* On peut enlever l'ombre pour le sous-menu */
+  white-space: nowrap; 
+  text-shadow: none !important; 
 }
 
 .dropdown-menu a:hover {
   color: var(--pink) !important;
 }
 
-/* Petit ajustement pour la navbar (enlève le width fixe qui risque de casser le design) */
 .navbar {
-  width: 100%; /* Utilise 100% au lieu de 1500px pour la réactivité */
+  width: 100%; 
   max-width: 100vw;
   box-sizing: border-box;
 }
 
-/* Style du Logo */
 .nav-logo {
   color: #300D19;
   font-family: Mogra;
@@ -100,11 +97,10 @@ body { font-family: var(--font); color: var(--dark); background: #fff; }
   color : inherit;
 }
 
-/* Liste des liens */
 .nav-links {
   display: flex;
   list-style: none;
-  gap: 40px; /* Espace entre les mots */
+  gap: 40px; 
   margin: 0;
   padding: 0;
   text-shadow: 0 4px 4px rgba(0, 0, 0, 0.15);
@@ -112,30 +108,25 @@ body { font-family: var(--font); color: var(--dark); background: #fff; }
 
 .nav-links a {
   text-decoration: none;
-  color: var(--dark); /* Utilise ton #1a1a1a */
+  color: var(--dark); 
   font-size: 18px;
   font-weight: 500;
   transition: color 0.3s ease;
 }
 
-/* Effet au survol ou page active */
 .nav-links a:hover, 
 .nav-links a.active {
-  color: var(--pink); /* Utilise ton rose #e91e7a */
+  color: var(--pink); 
 }
 
-/* Responsive mobile */
 @media (max-width: 768px) {
   .nav-links {
-    display: none; /* Cache les liens sur mobile pour faire un menu burger plus tard */
+    display: none; 
   }
   .nav-container {
     padding: 0 20px;
   }
 }
-
-/* ── HERO ── */
-/* --- Styles de la Section Héros --- */
 
 .hero-section {
   display: flex;
@@ -153,7 +144,6 @@ body { font-family: var(--font); color: var(--dark); background: #fff; }
   align-items: center;
 }
 
-/* --- Colonne Gauche : Texte --- */
 .hero-text-column {
   margin-left: -200px;
   display: flex;
@@ -163,30 +153,27 @@ body { font-family: var(--font); color: var(--dark); background: #fff; }
 
 .hero-title {
   font-size: 64px;
-  font-weight: 800; /* Plus épais pour un titre fort */
-  color: var(--dark); /* Utilise ton #1a1a1a */
+  font-weight: 800; 
+  color: var(--dark); 
   line-height: 137.5%;
   margin: 0;
   display: flex;
   flex-direction: column;
 }
 
-/* Les spans individuels pour forcer le passage à la ligne */
 .hero-title span {
   display: block;
 }
 
-/* Le mot "Yasmine" en rose */
 .hero-title .highlight {
-  color: var(--pink); /* Utilise ton rose #e91e7a */
-  display: inline; /* Pour qu'il reste sur la même ligne que "Moi c'est" */
+  color: var(--pink); 
+  display: inline; 
 }
 
-/* Ton Bouton */
 .hero-btn {
   display: inline-block;
   padding: 12px 28px;
-  background-color: var(--pink); /* Ton rose principal */
+  background-color: var(--pink); 
   color: #fff;
   text-decoration: none;
   font-size: 16px;
@@ -200,7 +187,6 @@ body { font-family: var(--font); color: var(--dark); background: #fff; }
   background-color: var(--pink-light);
   transform: translateY(-2px);
 }
-
 
 .hero-image-column {
   flex: 1; 
@@ -261,9 +247,8 @@ body { font-family: var(--font); color: var(--dark); background: #fff; }
   }
 }
 
-/* ── PINK BANNER ── */
 .banner {
-  background-color: var(--pink); /* Utilise ta variable rose */
+  background-color: var(--pink); 
   width: 100%;
   padding: 20px 0;
   color: white;
@@ -308,7 +293,6 @@ body { font-family: var(--font); color: var(--dark); background: #fff; }
   width: auto;
 }
 
-/* ── SECTION COMMON ── */
 section { padding: 60px 48px; max-width: 900px; margin: 0 auto; }
 .section-title {
   font-size: 48px;
@@ -316,8 +300,6 @@ section { padding: 60px 48px; max-width: 900px; margin: 0 auto; }
   margin-bottom: 32px;
 }
 
-/* ── PROJECTS ── */
-/* Utilisation de tes variables :root */
 .projects-wrapper {
   max-width: 1400px;
   width: 100%;
@@ -338,7 +320,6 @@ section { padding: 60px 48px; max-width: 900px; margin: 0 auto; }
   margin-bottom: 40px;
 }
 
-/* GRILLE FORCÉE SUR 3 COLONNES */
 .projects-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -347,7 +328,6 @@ section { padding: 60px 48px; max-width: 900px; margin: 0 auto; }
   width: 100%;
 }
 
-/* La Carte */
 .project-card {
   border: 2px solid var(--pink);
   background-color: #ffffff;
@@ -369,7 +349,6 @@ section { padding: 60px 48px; max-width: 900px; margin: 0 auto; }
   transform: translateY(-8px);
 }
 
-
 .project-img {
   position: absolute;
   inset: 0;
@@ -378,7 +357,6 @@ section { padding: 60px 48px; max-width: 900px; margin: 0 auto; }
   z-index: 0;
 }
 
-/* Le bloc d'info rose */
 .project-info {
   background-color: var(--pink);
   border-radius: 30px;
@@ -419,33 +397,28 @@ section { padding: 60px 48px; max-width: 900px; margin: 0 auto; }
   margin-bottom: 12px;
 }
 
-/* --- Style de base commun --- */
 .badge {
   display: inline-flex;
   align-items: center;
-  padding: 6px 16px; /* Plus de padding pour la forme pilule */
-  border-radius: 50px; /* Secret de la forme capsule */
+  padding: 6px 16px; 
+  border-radius: 50px; 
   font-size: 11px;
-  font-weight: 700; /* Gras pour l'impact, comme le bouton */
+  font-weight: 700; 
   text-transform: uppercase;
-  color: #ffffff; /* Texte blanc sur dégradé */
-  border: none; /* Pas de bordure pour ce style */
+  color: #ffffff; 
+  border: none; 
   
-  /* Ajout de l'ombre portée pour le relief */
   box-shadow: 0 4px 6px rgba(0, 0, 0, 0.15); 
   filter: saturate(0.8);
   backdrop-filter: blur(4px);
   
-  transition: all 0.3s ease; /* Pour les effets au survol */
+  transition: all 0.3s ease; 
 }
 
-
-/* Effet optionnel : augmente légèrement l'ombre au survol de la carte */
 .project-card:hover .badge {
   box-shadow: 0 6px 10px rgba(0, 0, 0, 0.25);
   transform: translateY(-1px);
 }
-/* Bouton Noir */
 .btn-savoir {
   background-color: var(--dark);
   color: #ffffff;
@@ -458,7 +431,6 @@ section { padding: 60px 48px; max-width: 900px; margin: 0 auto; }
   width: 100%;
 }
 
-
 .project-filters {
   display: flex;
   justify-content: left;
@@ -469,16 +441,15 @@ section { padding: 60px 48px; max-width: 900px; margin: 0 auto; }
 .filter-btn {
   padding: 10px 25px;
   border-radius: 50px;
-  background: transparent; /* Fond vide par défaut */
+  background: transparent; 
   font-weight: 700;
   cursor: pointer;
   transition: all 0.3s ease;
   text-transform: uppercase;
   font-size: 12px;
-  border: 2px solid; /* On définit l'épaisseur, la couleur vient après */
+  border: 2px solid; 
 }
 
-/* --- Bouton TOUS (Ton Rose #F43E7B) --- */
 .filter-btn[data-filter="all"] {
   color: var(--pink);
 }
@@ -512,7 +483,6 @@ section { padding: 60px 48px; max-width: 900px; margin: 0 auto; }
   box-shadow: 0 4px 16px rgba(244, 62, 123, 0.4);
 }
  
-/* --- Bouton CMS — Rose foncé #c42f65 --- */
 .btn-cms {
   border-color: var(--pink);
   color: var(--pink);
@@ -524,7 +494,6 @@ section { padding: 60px 48px; max-width: 900px; margin: 0 auto; }
   box-shadow: 0 4px 16px rgba(196, 47, 101, 0.4);
 }
  
-/* --- Bouton UI — Dark bordeaux #300D19 --- */
 .btn-ui {
   border-color: var(--dark);
   color: var(--dark);
@@ -540,9 +509,8 @@ section { padding: 60px 48px; max-width: 900px; margin: 0 auto; }
     display: none !important;
 }
 
-/* Optionnel : pour que l'affichage soit fluide */
 .project-card.show {
-    display: flex; /* ou block selon ton design */
+    display: flex; 
     animation: fadeIn 0.4s ease forwards;
 }
 
@@ -571,7 +539,6 @@ section { padding: 60px 48px; max-width: 900px; margin: 0 auto; }
     font-weight: 600;
 }
 
-
 .project-filters {
   display: flex;
   justify-content: left;
@@ -598,7 +565,6 @@ section { padding: 60px 48px; max-width: 900px; margin: 0 auto; }
   gap: 25px;
 }
 
-/* Base de la carte */
 .service-card {
   background: #fff;
   border-radius: 15px;
@@ -615,7 +581,6 @@ section { padding: 60px 48px; max-width: 900px; margin: 0 auto; }
   transform: translateY(-5px);
 }
 
-/* Boite pour l'icône / image */
 .service-icon-box {
   width: 100%;
   height: 180px;
@@ -623,10 +588,9 @@ section { padding: 60px 48px; max-width: 900px; margin: 0 auto; }
   display: flex;
   justify-content: center;
   align-items: center;
-  font-size: 50px; /* Taille de l'icône si font-awesome */
+  font-size: 50px; 
 }
 
-/* Texte sous l'icône */
 .service-text {
   font-size: 14px;
   line-height: 1.6;
@@ -634,31 +598,23 @@ section { padding: 60px 48px; max-width: 900px; margin: 0 auto; }
   margin: 0;
 }
 
-/* --- Variantes de couleurs --- */
-
-/* Carte 1 - Rose très clair */
 .card-light-pink { border-color: #ffeadf; }
 .bg-light-pink { background-color: #ffeadf; color: #f7b6d2; }
 
-/* Carte 2 - Rose moyen */
 .card-medium-pink { border-color: #ffb7ce; }
 .bg-medium-pink { background-color: #ffb7ce; color: var(--pink); }
 
-/* Carte 3 - Violet/Prune */
 .card-dark-purple { border-color: #8e5d6e; }
 .bg-dark-purple { background-color: #8e5d6e; color: #351a2a; }
 
-/* Responsive */
 @media (max-width: 900px) {
   .services-grid {
     grid-template-columns: 1fr;
   }
 }
 
-
-
 .about-me-section {
-  max-width: 1345px; /* Aligné avec le reste de ton site */
+  max-width: 1345px; 
   margin: 0 auto;
   padding: 80px 48px;
   font-family: var(--font);
@@ -669,27 +625,25 @@ section { padding: 60px 48px; max-width: 900px; margin: 0 auto; }
   font-weight: 800;
   color: var(--dark);
   margin-bottom: 40px;
-  letter-spacing: -0.5px; /* Un peu plus serré pour le style moderne */
+  letter-spacing: -0.5px; 
 }
 
 .about-me-content {
-  max-width: 1345px; /* On limite un peu la largeur du texte pour la lecture */
+  max-width: 1345px; 
 }
 
 .about-me-content p {
   font-size: 18px;
-  line-height: 1.7; /* Très important pour l'aspect "propre" de ta maquette */
+  line-height: 1.7; 
   color: var(--dark);
-  font-weight: 600; /* Le texte sur ton image semble un peu épais */
+  font-weight: 600; 
   margin-bottom: 30px;
 }
 
-/* On peut adoucir légèrement le deuxième paragraphe si besoin */
 .about-me-content p:last-child {
   margin-bottom: 0;
 }
 
-/* Responsive mobile */
 @media (max-width: 768px) {
   .about-me-section {
     padding: 60px 24px;
@@ -703,7 +657,6 @@ section { padding: 60px 48px; max-width: 900px; margin: 0 auto; }
     font-size: 16px;
   }
 }
-
 
 .skills-section {
   max-width: 1235px;
@@ -719,7 +672,6 @@ section { padding: 60px 48px; max-width: 900px; margin: 0 auto; }
   margin-bottom: 40px;
 }
 
-/* Container des boutons de filtre */
 .skills-filters {
   display: flex;
   justify-content: left;
@@ -728,7 +680,6 @@ section { padding: 60px 48px; max-width: 900px; margin: 0 auto; }
   margin: 24px 0;
 }
 
-/* Style de base des boutons */
 .filter-btn {
   padding: 10px 35px;
   border-radius: 50px;
@@ -737,15 +688,13 @@ section { padding: 60px 48px; max-width: 900px; margin: 0 auto; }
   font-weight: 600;
   cursor: pointer;
   transition: all 0.3s ease;
-  border: 2px solid; /* On laisse la couleur se définir par les classes ci-dessous */
+  border: 2px solid; 
 }
 
-/* Couleurs spécifiques par bouton */
 .btn-all  { border-color: var(--pink); color: var(--dark); }
 .btn-code { border-color: var(--pink-light); color: var(--dark); }
 .btn-cms  { border-color: var(--pink); color: var(--dark); }
 .btn-ui   { border-color: var(--dark); color: var(--dark); }
-
 
 .btn-all.active {
   background-color: var(--pink);
@@ -770,42 +719,37 @@ section { padding: 60px 48px; max-width: 900px; margin: 0 auto; }
 .skills-list {
   display: flex;
   flex-direction: column;
-  gap: 30px; /* Espace entre chaque catégorie */
+  gap: 30px; 
   margin-top: 40px;
 }
 
-/* Une ligne complète (Titre + Logos) */
 .skills-row {
   display: flex;
-  align-items: center; /* Aligne verticalement le titre et les images */
+  align-items: center; 
   transition: all 0.4s ease;
   min-height: 80px;
 }
 
-/* Cache les lignes filtrées via JS */
 .skills-row.hidden {
   display: none;
 }
 
-/* Le titre à gauche (ex: Langages Front-End :) */
 .skills-cat-title {
-  width: 280px; /* Largeur fixe pour aligner le début des logos */
+  width: 280px; 
   font-family: var(--font);
   font-size: 22px;
   font-weight: 700;
   color: var(--dark);
   margin: 0;
-  flex-shrink: 0; /* Empêche le titre de rétrécir */
+  flex-shrink: 0; 
 }
 
-/* Le groupe de logos à droite */
 .skills-icons {
   display: flex;
-  gap: 30px; /* Espace entre chaque bloc logo+texte */
+  gap: 30px; 
   flex-wrap: wrap;
 }
 
-/* Chaque bloc individuel (Image + Texte) */
 .skill-item {
   display: flex;
   flex-direction: column;
@@ -815,15 +759,13 @@ section { padding: 60px 48px; max-width: 900px; margin: 0 auto; }
   min-width: 70px;
 }
 
-/* Style des images SVG/PNG */
 .skill-item img {
-  height: 40px; /* Taille uniforme pour tous les logos */
+  height: 40px; 
   width: auto;
   object-fit: contain;
   filter: brightness(0) saturate(100%) invert(11%) sepia(18%) saturate(1535%) hue-rotate(296deg) brightness(91%) contrast(92%);
 }
 
-/* Le petit texte sous le logo */
 .skill-item span {
   font-family: var(--font);
   font-size: 11px;
@@ -833,7 +775,6 @@ section { padding: 60px 48px; max-width: 900px; margin: 0 auto; }
   text-align: center;
 }
 
-/* --- RESPONSIVE --- */
 @media (max-width: 900px) {
   .skills-row {
     flex-direction: column;
@@ -847,8 +788,6 @@ section { padding: 60px 48px; max-width: 900px; margin: 0 auto; }
     gap: 20px;
   }
 }
-
-
 
 .experience-section {
   width: 100%;
@@ -874,44 +813,38 @@ section { padding: 60px 48px; max-width: 900px; margin: 0 auto; }
   flex-direction: column;
 }
 
-/* --- Chaque ligne (Item) --- */
 .tl-item {
   display: flex;
   width: 100%;
   min-height: 230px;
 }
 
-/* --- Les Colonnes (Contenu Gauche / Centre / Droite) --- */
 .tl-content {
   flex: 1;
-  width: 45%; /* Largeur égale pour les deux côtés */
+  width: 45%; 
   align-items: center; 
   flex-direction: row;
 }
 
-/* Colonne Gauche */
 .tl-left {
   padding-right: 50px;
   text-align: left;
 }
 
-/* Colonne Droite */
 .tl-right {
   padding-left: 50px;
   text-align: left;
 }
 
-/* --- L'Axe Central --- */
 .tl-center {
-  width: 4px; /* Épaisseur de la ligne */
-  background-color: var(--dark); /* Couleur marron */
+  width: 4px; 
+  background-color: var(--dark); 
   position: relative;
   display: flex;
   justify-content: center;
-  flex-shrink: 0; /* Empêche l'axe de s'écraser */
+  flex-shrink: 0; 
 }
 
-/* Le point blanc sur la ligne */
 .tl-dot {
   position: absolute;
   top: 10px;
@@ -923,7 +856,6 @@ section { padding: 60px 48px; max-width: 900px; margin: 0 auto; }
   z-index: 10;
 }
 
-/* --- Style du texte --- */
 .tl-title {
   font-size: 18px;
   font-weight: 700;
@@ -937,40 +869,34 @@ section { padding: 60px 48px; max-width: 900px; margin: 0 auto; }
   line-height: 1.6;
 }
 
-/* --- Les bulles d'images (Grisées) --- */
-/* Le conteneur cercle */
 .tl-image-circle {
     width: 140px;
     height: 140px;
     background-color: #d9d9d9;
     border-radius: 50%;
-    overflow: hidden; /* INDISPENSABLE : Coupe tout ce qui dépasse du cercle */
+    overflow: hidden; 
     display: flex;
     justify-content: center;
     align-items: center;
-    margin: 20px auto; /* Centre le cercle dans sa colonne */
+    margin: 20px auto; 
 }
 
-/* L'image à l'intérieur */
 .tl-image-circle img {
     width: 100%;
     height: 100%;
-    object-fit: cover; /* MAGIE : Remplit le cercle sans écraser l'image */
-    object-position: center; /* Centre le sujet de la photo */
+    object-fit: cover; 
+    object-position: center; 
 }
 
-/* Centrer l'image dans la colonne de droite */
 .tl-right .tl-image-circle {
     margin-left: 0; 
 }
 
-/* Centrer l'image dans la colonne de gauche */
 .tl-left .tl-image-circle {
     margin-right: 0;
     margin-left: auto;
 }
 
-/* RESPONSIVE : Sur mobile on tout aligner à gauche */
 @media (max-width: 768px) {
   .tl-item {
     flex-direction: column;
@@ -984,12 +910,10 @@ section { padding: 60px 48px; max-width: 900px; margin: 0 auto; }
     margin-bottom: 20px;
   }
   .tl-center {
-    display: none; /* On cache l'axe central complexe sur mobile */
+    display: none; 
   }
 }
 
-
-/* ── FOOTER / CONTACT ── */
 #contact {
   background: var(--dark);
   color: #fff;
@@ -1056,7 +980,6 @@ section { padding: 60px 48px; max-width: 900px; margin: 0 auto; }
 }
 .btn-envoyer:hover { opacity: .85; }
 
-/* ── OVERLAY ── */
 .overlay-backdrop {
   display: none;
   position: fixed;
@@ -1240,7 +1163,6 @@ section { padding: 60px 48px; max-width: 900px; margin: 0 auto; }
   color: #fff;
 }
  
-/* LinkedIn garde sa couleur signature au hover */
 .social-btn--linkedin:hover {
   background: #0A66C2;
   border-color: #0A66C2;
