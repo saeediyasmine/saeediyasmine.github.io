@@ -128,3 +128,7 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
 });
+// Ferme la modale avec la touche Échap
+document.addEventListener('keydown', (event) => {
+  if (event.key === 'Escape') closeOverlay(null, true);
+});

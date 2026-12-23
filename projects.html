@@ -62,6 +62,7 @@
       <div class="project-filters">
         <button class="filter-btn active" data-filter="all">Tous</button>
         <button class="filter-btn btn-code" data-filter="cat-code">Code</button>
+        <button class="filter-btn" data-filter="cat-ia">IA</button>
         <button class="filter-btn btn-ui" data-filter="cat-ui">UI Design</button>
         <button class="filter-btn btn-branding" data-filter="cat-branding">Branding</button>
       </div>
@@ -82,6 +83,61 @@
             <span class="project-date">En cours</span>
           </div>
           <p class="project-desc">Plateforme de réservation de loisirs. Digitalisation complète de l'expérience client.</p>
+          <button class="btn-savoir">En savoir plus ›</button>
+        </div>
+      </div>
+
+      <div class="project-card cat-code" onclick="openOverlay(
+        'Stats Volley',
+        'Décembre 2026',
+        '<strong>📍 Contexte</strong><br>Projet personnel né d\'un besoin réel : suivre les statistiques de mon équipe de volley depuis un iPad.<br><br><strong>🎯 Objectifs</strong><br>Saisir vite les actions et les fautes en plein match, résumer la rencontre et orienter les entraînements.<br><br><strong>⚙️ Actions réalisées</strong><br>Saisie sur un terrain visuel, gestion du libéro, des changements et des temps morts, sauvegarde locale et mode hors ligne installable. Interface avec thème sombre et plusieurs palettes.<br><br><strong>📊 Résultats</strong><br>Une application installable qui fonctionne sans connexion et conserve les données sur l’appareil.',
+        ['HTML', 'CSS', 'JavaScript', 'PWA'],
+        'img/statsvolley.png'
+      )">
+        <div class="project-img"><img src="img/statsvolley.png" alt="Stats Volley"></div>
+        <div class="project-info">
+          <div class="project-meta">
+            <span class="project-name">Stats Volley</span>
+            <span class="project-date">Décembre 2026</span>
+          </div>
+          <p class="project-desc">Application sur iPad pour suivre les statistiques de mon équipe de volley en plein match.</p>
+          <button class="btn-savoir">En savoir plus ›</button>
+        </div>
+      </div>
+
+      <div class="project-card cat-code" onclick="openOverlay(
+        'Serveur web Linux',
+        'Décembre 2026',
+        '<strong>📍 Contexte</strong><br>Projet d\'école en binôme : héberger un site statique sur un serveur Debian chez AWS EC2.<br><br><strong>🎯 Objectifs</strong><br>Administrer un serveur, gérer les utilisateurs et les droits, sécuriser l\'accès et automatiser les tâches.<br><br><strong>⚙️ Actions réalisées</strong><br>Configuration de Nginx, des groupes, permissions et ACL, de l\'accès SSH par clé et de Fail2ban. Scripts Bash de déploiement et de monitoring, lancé par un timer systemd. Rédaction d\'un runbook.<br><br><strong>📊 Résultats</strong><br>Serveur configuré et documenté, avec un contrôle automatique toutes les 5 minutes.',
+        ['Debian', 'Nginx', 'Bash', 'AWS EC2', 'Fail2ban'],
+        'img/linux.svg'
+      )">
+        <div class="project-img"><img src="img/linux.svg" alt="Serveur web Linux"></div>
+        <div class="project-info">
+          <div class="project-meta">
+            <span class="project-name">Serveur web Linux</span>
+            <span class="project-date">Décembre 2026</span>
+          </div>
+          <p class="project-desc">Projet d'école : mise en place et sécurisation d'un serveur Debian avec Nginx.</p>
+          <button class="btn-savoir">En savoir plus ›</button>
+        </div>
+      </div>
+
+      <!-- [À COMPLÉTER : GIF du chat] -->
+      <div class="project-card cat-code cat-ia" onclick="openOverlay(
+        'Carnet de Teyvat',
+        'Nov. à déc. 2026',
+        '<em>Guide de fan Genshin Impact avec assistant IA local</em><br><br>Carnet de Teyvat est un site de fan sur Genshin Impact, créé pour un projet d\'école dont l\'objectif était d\'intégrer un LLM dans un site web. Il réunit tous les personnages avec leurs builds, les armes, les artefacts et les ressources à farmer, dans un style sombre inspiré de l\'interface du jeu et de HoYoLAB. Un assistant, représenté par une mascotte animée, répond aux questions grâce à un modèle de langage qui tourne entièrement en local.<br><br><strong>⚙️ Technique</strong><br>Le site est écrit en HTML, CSS et JavaScript pur, sans framework, avec des modules ES et une architecture claire : design tokens CSS, composants, une section par fichier, données séparées du code. Les données (122 personnages, 256 armes, 63 sets d\'artefacts, 24 livres de talent) sont générées par un script Node.js à partir de la base genshin-db, avec les noms officiels en français. Les listes s\'affichent par paliers de lignes complètes avec un bouton « Afficher plus », et les textes longs sont tronqués avec un bouton « Voir plus ». Les images disposent d\'une chaîne de sources de secours pour rester fiables.<br><br><strong>🤖 Assistant</strong><br>L\'assistant utilise Ollama et le modèle qwen2.5:3b en streaming. Comme un petit modèle se trompe facilement (il avait inventé des réactions élémentaires), j\'ai appliqué le principe « le code calcule, le LLM explique » : un routeur de questions envoie les équipes, les réactions, les builds et le farm à du code déterministe et testé.<br><br><a href=&quot;https://github.com/saeediyasmine/cours-ia-3iw-tp/tree/main/app/genshin-site&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;>Voir le code sur GitHub</a>',
+        ['HTML5', 'CSS3', 'JavaScript (modules ES)', 'Node.js', 'Ollama', 'LLM local (qwen2.5:3b)', 'genshin-db', 'esbuild', 'SVG', 'node:test'],
+        'img/teyvat.jpg'
+      )">
+        <div class="project-img"><img src="img/teyvat.jpg" alt="Accueil de Carnet de Teyvat avec les pastilles d'éléments" loading="lazy"></div>
+        <div class="project-info">
+          <div class="project-meta">
+            <span class="project-name">Carnet de Teyvat</span>
+            <span class="project-date">2026</span>
+          </div>
+          <p class="project-desc">Guide de fan Genshin Impact : 122 personnages, 256 armes, 63 sets d'artefacts et un assistant IA qui tourne en local avec Ollama. Projet d'école en HTML, CSS et JavaScript.</p>
           <button class="btn-savoir">En savoir plus ›</button>
         </div>
       </div>
