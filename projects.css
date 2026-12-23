@@ -307,49 +307,20 @@ section { padding: 60px 48px; max-width: 900px; margin: 0 auto; }
   border: 2px solid; /* On définit l'épaisseur, la couleur vient après */
 }
 
-/* --- Bouton TOUS (Ton Rose #F43E7B) --- */
-.filter-btn[data-filter="all"] {
-  color: var(--pink);
+/* --- Une seule règle de couleur pour tous les filtres --- */
+.filter-btn {
+  color: var(--dark);
+  border-color: var(--pink);
 }
-.filter-btn[data-filter="all"].active, 
-.filter-btn[data-filter="all"]:hover {
+.filter-btn:hover {
+  background: var(--pink-bg);
+}
+.filter-btn.active {
   background: var(--pink);
-  color: white;
-  border: none;
+  color: #fff;
   box-shadow: 0 4px 12px rgba(244, 62, 123, 0.3);
 }
 
-.btn-code {
-  color: var(--pink-light);
-}
-.btn-code.active, .btn-code:hover {
-  background: var(--pink-light);
-  color: white;
-  border: none;
-  box-shadow: 0 4px 12px rgba(255, 154, 216, 0.781);
-}
-
-/* --- Bouton UI DESIGN (Violet lumineux) --- */
-.btn-ui {
-  color: var(--pink);
-}
-.btn-ui.active, .btn-ui:hover {
-  background: linear-gradient(135deg, #fe67ab 0%, #f23775 100%);
-  color: white;
-  border: none;
-  box-shadow: 0 4px 12px rgba(252, 15, 157, 0.4);
-}
-
-/* --- Bouton BRANDING (Orange flamboyant) --- */
-.btn-branding {
-  color: var(--dark);
-}
-.btn-branding.active, .btn-branding:hover {
-  background: linear-gradient(135deg, #a6089c 0%, #5b0561 100%);
-  color: white;
-  border: none;
-  box-shadow: 0 4px 12px rgba(169, 4, 103, 0.4);
-}
 .project-card.hide {
     display: none !important;
 }
